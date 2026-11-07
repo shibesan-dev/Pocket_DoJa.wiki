@@ -10,12 +10,3 @@ Browse the compatibility list by game title:
 | # | Game Title | Pocket DoJa Version | Status | Notes |
 |---:|---|:---:|:---:|---|
 | 1 |  | |  | |
-
-
-## Status Guide
-
-- 🟢 **Fully Working:** Runs and plays normally without major known issues.
-- 🟡 **Mostly Working:** Playable with minor issues.
-- 🟠 **Partially Working:** Runs, but has significant gameplay or feature issues.
-- 🔴 **Not Working:** Fails to launch, crashes, freezes, or is unplayable.
-- ⚪ **Untested:** Not yet tested.
