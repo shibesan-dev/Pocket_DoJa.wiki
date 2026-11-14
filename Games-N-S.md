@@ -13,7 +13,7 @@ Browse the compatibility list by game title:
 | 32 | Pink Sweets Gaiden-Taisen Rose Sisters | 1.3.0a | 🟢 Fully Working | CN, JP |
 | 33 | Pocket Block Breaker DX (Trial) | 1.3.0a | 🟢 Fully Working | EN, JP |
 | 34 | Pocket Penta's Fishing Adventure DX | 1.3.0a | 🟢 Fully Working | EN, JP |
-| 35 | Real ZERO Another Edition (Trial) | 1.3.0a | Partially Working | CN, JP |
+| 35 | Real ZERO Another Edition (Trial) | 1.3.0a | 🟠 Partially Working | CN, JP |
 | 36 | Rockman DASH, Great Adventure on 5 Islands | 1.3.0a | 🟢 Fully Working | EN, JP |
 | 37 | Rockman The Puzzle Battle | 1.3.0a | 🟢 Fully Working | CN, JP |
 | 38 | RockManEXE - Legend of Network | 1.2.0 | 🟢 Fully Working | EN, JP |
