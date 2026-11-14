@@ -28,8 +28,8 @@ Browse the compatibility list by game title:
 | 17 | DoDonPachi DaiOuJou DX Reco Ver | 1.3.0a | 🟢 Fully Working | CN, JP |
 | 18 | Dragon Quest (incl. 1P) | 1.3.0a | 🟢 Fully Working | JP |
 | 19 | Dragon Quest 2 (incl. 2H, 2P, 2F - Part 1 & Part 2, Vol.1, Vol.2) | 1.3.0a | 🟢 Fully Working | JP |
-| 20 | Dragon Quest 3 (incl. Trial) | 🟢 1.3.0a | Fully Working | JP |
-| 21 | Dragon Quest Monster Arena [Trial] | 🟢 1.3.0a | 🟢 Fully Working | JP |
+| 20 | Dragon Quest 3 (incl. Trial) | 1.3.0a | 🟢 Fully Working | JP |
+| 21 | Dragon Quest Monster Arena [Trial] | 1.3.0a | 🟢 Fully Working | JP |
 | 22 | Dragon Quest Monster Battle Road Victory Character Code Scanner | 1.3.0a | 🟢 Fully Working | JP |
 | 23 | Dragon Quest More Mystery Dungeon MOBILE (Trial ver.) | 1.3.0a | 🟢 Fully Working | JP |
 | 24 | Escape From Being a NEET - Usuko's Job Hunting Labyrinth | 1.3.0a | 🟢 Fully Working | CN, JP |
