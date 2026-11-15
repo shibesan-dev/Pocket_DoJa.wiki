@@ -29,7 +29,7 @@ Browse the compatibility list by game title:
 | 45 | Megaman Panic Fire | 1.3.0a | 🟢 Fully Working | EN, JP |
 | 46 | Megaman Tennis | 1.3.0a | 🟢 Fully Working | EN, JP |
 | 47 | Moba Bowling | 1.3.0a | 🟢 Fully Working | EN, JP |
-| 48 | Monster Hunter i for SH | 1.3.0a | 🟢 Fully Working | EN, JP |
+| 48 | Monster Hunter i for SH | 1.3.0a | 🟠 Partially Working | EN, JP |
 | 49 | Mushihimesama DX | 1.3.0a | 🟢 Fully Working | CN, JP |
 | 50 | Mushihimesama Futari | 1.3.0a | 🟢 Fully Working | CN, JP |
 | 51 | Mushihimesama Gaiden | 1.3.0a | 🟢 Fully Working | CN, JP |
